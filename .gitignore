@@ -1,0 +1,36 @@
+.vercel
+
+# Dependencies
+node_modules/
+
+# Build/cache artifacts
+dist/
+build/
+.next/
+coverage/
+.cache/
+
+# Large/archive files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Large media/design files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.psd
+*.ai
+*.sketch
+*.fig
+*.blend
+
+# Misc large/binary artifacts
+*.iso
+*.dmg
+*.exe
+*.bin
